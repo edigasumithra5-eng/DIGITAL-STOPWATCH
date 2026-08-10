@@ -1,0 +1,25 @@
+RESET
+  ↓
+00:00
+  ↓
+START
+  ↓
+00:01
+  ↓
+00:02
+  ↓
+00:03
+  ↓
+...
+  ↓
+STOP
+  ↓
+Time remains unchanged
+  ↓
+START
+  ↓
+Counting resumes
+  ↓
+RESET
+  ↓
+00:00
